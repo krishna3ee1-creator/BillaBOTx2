@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "orvythmc.sadhost.com",
-    "port": 27778,
-    "version": "1.20.1",
+    "ip": "BillaKaMau.aternos.me",
+    "port": 29888,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
@@ -19,8 +19,8 @@
   },
   "utils": {
     "auto-auth": {
-      "enabled": true,
-      "password": "DarkZyroxback"
+      "enabled": false,
+      "password": "69495688"
     },
     "anti-afk": {
       "enabled": true,
